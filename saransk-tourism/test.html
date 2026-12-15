@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тест: Насколько ты мордвин? — По Мордовии</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="bg-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+        <div class="blob blob-4"></div>
+    </div>
+
+    <header class="header glass">
+        <a href="index.html" class="logo">
+            <span class="logo-icon">🦊</span>
+            <span class="logo-text">По Мордовии</span>
+        </a>
+        <button class="burger" id="burgerBtn" aria-label="Меню">
+            <span></span><span></span><span></span>
+        </button>
+        <nav class="nav" id="navMenu">
+            <a href="index.html" class="nav-btn">Главная</a>
+            <a href="attractions.html" class="nav-btn">Места</a>
+            <a href="malls.html" class="nav-btn">ТЦ</a>
+            <a href="guides.html" class="nav-btn">Гиды</a>
+            <a href="hotels.html" class="nav-btn">Отели</a>
+            <a href="facts.html" class="nav-btn">Факты</a>
+            <a href="test.html" class="nav-btn active">Тест</a>
+            <a href="reviews.html" class="nav-btn">Отзывы</a>
+            <a href="register.html" class="nav-btn nav-btn-accent" id="authBtn">Войти</a>
+            <a href="#" class="nav-btn" id="adminBtn">Войти как администратор</a>
+        </nav>
+    </header>
+
+    <main class="page-container">
+        <h1 class="page-title">🧬 Насколько ты мордвин?</h1>
+        <p class="page-subtitle">Ответь на 5 вопросов и узнай свой процент!</p>
+
+        <div class="test-block glass">
+            <form id="testForm">
+                <div class="question">
+                    <p>1. Ты когда-нибудь был(а) в Мордовии?</p>
+                    <label><input type="radio" name="q1" value="yes" required> Да, конечно!</label>
+                    <label><input type="radio" name="q1" value="no"> Нет, но хочу</label>
+                </div>
+                <div class="question">
+                    <p>2. Знаешь, кто такие эрзя и мокша?</p>
+                    <label><input type="radio" name="q2" value="yes" required> Да, это мордовские народы</label>
+                    <label><input type="radio" name="q2" value="no"> Впервые слышу</label>
+                </div>
+                <div class="question">
+                    <p>3. Пробовал(а) мордовские блины?</p>
+                    <label><input type="radio" name="q3" value="yes" required> Да, очень вкусно!</label>
+                    <label><input type="radio" name="q3" value="no"> Нет, ещё нет</label>
+                </div>
+                <div class="question">
+                    <p>4. Знаешь, где храм Фёдора Ушакова?</p>
+                    <label><input type="radio" name="q4" value="yes" required> Да, на площади Тысячелетия</label>
+                    <label><input type="radio" name="q4" value="no"> Не знаю</label>
+                </div>
+                <div class="question">
+                    <p>5. Любишь мордовскую кухню?</p>
+                    <label><input type="radio" name="q5" value="yes" required> Обожаю!</label>
+                    <label><input type="radio" name="q5" value="no"> Ещё не пробовал(а)</label>
+                </div>
+                <button type="submit" class="btn-primary btn-block">Узнать результат</button>
+            </form>
+            <div id="testResult" class="result-box glass-light"></div>
+        </div>
+    </main>
+
+    <footer class="footer glass-dark">
+        <div class="footer-content">
+            <div class="footer-col">
+                <h3>🦊 По Мордовии</h3>
+                <p>Открываем настоящую Мордовию для туристов.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Контакты</h4>
+                <p>📧 <a href="mailto:po.mordovii@mail.ru">po.mordovii@mail.ru</a></p>
+                <p>📞 +7 (8342) 12-34-56</p>
+            </div>
+            <div class="footer-col">
+                <h4>Разделы</h4>
+                <p><a href="attractions.html">Достопримечательности</a></p>
+                <p><a href="facts.html">Необычные факты</a></p>
+            </div>
+        </div>
+        <p class="copyright">© 2025 Туристическое агентство «По Мордовии»</p>
+    </footer>
+
+<script src="js/script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="js/supabase-config.js"></script>
+<script src="js/admin-login.js"></script>
+</body>
+</html>
